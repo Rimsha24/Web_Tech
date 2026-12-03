@@ -5,7 +5,7 @@ Welcome to the **Web Technology Repository**! This space is built for students t
 ---
 
 ## 🎯 Purpose
-* Create a shared portfolio of student web development projects.
+* Create a shared web development projects.
 * Practice modern web technologies (HTML5, CSS3, JavaScript, React, Node.js, PHP, Databases, etc.).
 * Learn collaborative version control using Git and GitHub.
 
